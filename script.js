@@ -17,6 +17,7 @@ const student = {
     }
 };
 student.greet()
+//в примере в уроке уже была одна секунда, захотелось попробовать и другой время
 
 //3
 const applyToAll = (fn, arr) => arr.map(element => fn(element));
@@ -24,3 +25,4 @@ const arguments = [1, 2, 3, 4, 5];
 const tripple = x => x * 3;
 const trippledNumbers = applyToAll(tripple, arguments);
 console.log(trippledNumbers);
+
